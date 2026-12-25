@@ -1,0 +1,524 @@
+6
+4
+84
+00:22:39.451
+Backend
+Log
+ Starting build...
+  Reusing configuration cache.
+  > Task :app:preBuild UP-TO-DATE
+  > Task :app:generateDebugAssets UP-TO-DATE
+  > Task :app:preDebugBuild UP-TO-DATE
+  > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+  > Task :app:generateDebugBuildConfig UP-TO-DATE
+  > Task :app:processDebugGoogleServices UP-TO-DATE
+  > Task :app:generateDebugResources UP-TO-DATE
+  > Task :app:packageDebugResources UP-TO-DATE
+  > Task :app:javaPreCompileDebug UP-TO-DATE
+  > Task :app:desugarDebugFileDependencies UP-TO-DATE
+  > Task :app:checkDebugDuplicateClasses UP-TO-DATE
+  > Task :app:mergeDebugAssets UP-TO-DATE
+  > Task :app:checkDebugAarMetadata UP-TO-DATE
+  > Task :app:compressDebugAssets UP-TO-DATE
+  > Task :app:mergeLibDexDebug UP-TO-DATE
+  > Task :app:mapDebugSourceSetPaths UP-TO-DATE
+  > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+  > Task :app:extractDeepLinksDebug UP-TO-DATE
+  > Task :app:mergeDebugResources UP-TO-DATE
+  > Task :app:processDebugMainManifest UP-TO-DATE
+  > Task :app:mergeDebugJniLibFolders UP-TO-DATE
+  > Task :app:mergeExtDexDebug UP-TO-DATE
+  > Task :app:processDebugManifest UP-TO-DATE
+  > Task :app:validateSigningDebug UP-TO-DATE
+  > Task :app:processDebugManifestForPackage UP-TO-DATE
+  > Task :app:writeDebugAppMetadata UP-TO-DATE
+  > Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+  > Task :app:mergeDebugNativeLibs UP-TO-DATE
+  > Task :app:stripDebugDebugSymbols UP-TO-DATE
+  > Task :app:processDebugNavigationResources UP-TO-DATE
+  > Task :app:compileDebugNavigationResources UP-TO-DATE
+  > Task :app:parseDebugLocalResources UP-TO-DATE
+  > Task :app:generateDebugRFile UP-TO-DATE
+  > Task :app:kspDebugKotlin UP-TO-DATE
+  > Task :app:processDebugResources UP-TO-DATE
+  > Task :app:compileDebugKotlin UP-TO-DATE
+  > Task :app:processDebugJavaRes UP-TO-DATE
+  > Task :app:compileDebugJavaWithJavac UP-TO-DATE
+  > Task :app:dexBuilderDebug UP-TO-DATE
+  > Task :app:mergeDebugJavaResource UP-TO-DATE
+  > Task :app:mergeProjectDexDebug UP-TO-DATE
+  > Task :app:packageDebug UP-TO-DATE
+  > Task :app:assembleDebug UP-TO-DATE
+  > Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+  
+  BUILD SUCCESSFUL in 1s
+  39 actionable tasks: 39 up-to-date
+  Configuration cache entry reused. 
+00:22:39.451
+Backend
+Log
+ Build successful. 
+00:22:39.451
+Backend
+Log
+ Environment variables updated. Dev server not running. 
+00:22:39.671
+System
+Build
+ Render End 
+00:22:39.750
+Backend
+Log
+ CONNECTED 
+00:22:49.934
+Backend
+Log
+ Starting build... 
+00:22:51.270
+Backend
+Log
+ Reusing configuration cache. 
+00:22:51.372
+Backend
+Log
+ > Task :app:preBuild UP-TO-DATE 
+00:22:51.372
+Backend
+Log
+ > Task :app:generateDebugAssets UP-TO-DATE 
+00:22:51.445
+Backend
+Log
+ > Task :app:preDebugBuild UP-TO-DATE 
+00:22:51.445
+Backend
+Log
+ > Task :app:processDebugGoogleServices UP-TO-DATE 
+00:22:51.445
+Backend
+Log
+ > Task :app:generateDebugResources UP-TO-DATE 
+00:22:51.445
+Backend
+Log
+ > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE 
+00:22:51.496
+Backend
+Log
+ > Task :app:generateDebugBuildConfig UP-TO-DATE 
+00:22:51.497
+Backend
+Log
+ > Task :app:javaPreCompileDebug UP-TO-DATE 
+00:22:51.497
+Backend
+Log
+ > Task :app:packageDebugResources UP-TO-DATE 
+00:22:51.497
+Backend
+Log
+ > Task :app:desugarDebugFileDependencies UP-TO-DATE 
+00:22:51.567
+Backend
+Log
+ > Task :app:checkDebugDuplicateClasses UP-TO-DATE 
+00:22:51.567
+Backend
+Log
+ > Task :app:mergeDebugAssets UP-TO-DATE 
+00:22:51.617
+Backend
+Log
+ > Task :app:checkDebugAarMetadata UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:compressDebugAssets UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mapDebugSourceSetPaths UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mergeLibDexDebug UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:extractDeepLinksDebug UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mergeExtDexDebug UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mergeDebugJniLibFolders UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:processDebugMainManifest UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:processDebugManifest UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:processDebugManifestForPackage UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mergeDebugNativeLibs UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:mergeDebugResources UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:validateSigningDebug UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:writeDebugAppMetadata UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:writeDebugSigningConfigVersions UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:stripDebugDebugSymbols UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:processDebugNavigationResources UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:parseDebugLocalResources UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:generateDebugRFile UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:compileDebugNavigationResources UP-TO-DATE 
+00:22:51.618
+Backend
+Log
+ > Task :app:kspDebugKotlin UP-TO-DATE 
+00:22:51.762
+Backend
+Log
+ > Task :app:processDebugResources UP-TO-DATE 
+00:22:51.762
+Backend
+Log
+ > Task :app:compileDebugKotlin UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:processDebugJavaRes UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:compileDebugJavaWithJavac UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:dexBuilderDebug UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:mergeDebugJavaResource UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:mergeProjectDexDebug UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:packageDebug UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:assembleDebug UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ > Task :app:createDebugApkListingFileRedirect UP-TO-DATE 
+00:22:51.814
+Backend
+Log
+ BUILD SUCCESSFUL in 1s 
+00:22:51.814
+Backend
+Log
+ 39 actionable tasks: 39 up-to-date 
+00:22:51.814
+Backend
+Log
+ Configuration cache entry reused. 
+00:22:51.871
+Backend
+Log
+ Build successful. 
+00:23:23.501
+Android
+Log
+ 12-24 19:23:05.741 5501 I/mhunters.vqkxzp: Late-enabling -Xcheck:jni 
+00:23:23.501
+Android
+Log
+ 12-24 19:23:05.755 5501 I/mhunters.vqkxzp: Using CollectorTypeCMC GC. 
+00:23:23.501
+Android
+Debug
+ 12-24 19:23:05.792 5501 D/nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok 
+00:23:23.501
+Android
+Debug
+ 12-24 19:23:05.885 5501 D/ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar 
+00:23:23.502
+Android
+Debug
+ 12-24 19:23:07.389 5501 D/nativeloader: Configuring clns-7 for other apk /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64:/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.aistudio.realmhunters.vqkxzp 
+00:23:23.502
+Android
+Debug
+ 12-24 19:23:07.398 5501 V/GraphicsEnvironment: Currently set values for:
+angle_gl_driver_selection_pkgs=[]
+angle_gl_driver_selection_values=[]
+Global.Settings values are invalid: number of packages: 0, number of values: 0
+Neither updatable production driver nor prerelease driver is supported. 
+00:23:23.502
+Android
+Log
+ 12-24 19:23:07.428 5501 I/FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT] 
+00:23:23.502
+Android
+Log
+ 12-24 19:23:07.434 5501 I/FirebaseInitProvider: FirebaseApp initialization successful 
+00:23:23.503
+Android
+Error
+ 12-24 19:23:07.465 5501 E/TransactionExecutor: Failed to execute the transaction: tId:1719112519 ClientTransaction{
+tId:1719112519   transactionItems=[
+tId:1719112519     LaunchActivityItem{activityToken=android.os.BinderProxy@e32e484,intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.aistudio.realmhunters.vqkxzp/com.example.MainActivity },ident=182233885,info=ActivityInfo{3142a69 com.example.MainActivity},curConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.101 fontWeightAdjustment=0},overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.5 fontWeightAdjustment=0},deviceId=0,referrer=null,procState=2,state=null,persistentState=null,pendingResults=null,pendingNewIntents=null,sceneTransitionInfo=null,profilerInfo=null,assistToken=android.os.BinderProxy@7bb38a2,shareableActivityToken=android.os.BinderProxy@544a933,activityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 2400, 1080), taskFragmentBounds=Rect(0, 0 - 2400, 1080)}}
+tId:1719112519     ResumeActivityItem{mActivityToken=android.os.BinderProxy@e32e484,procState=-1,updateProcState=false,isForward=true,shouldSendCompatFakeFocus=false}
+tId:1719112519     Target activity: Not found for token: android.os.BinderProxy@e32e484
+tId:1719112519   ]
+tId:1719112519 } 
+00:23:23.503
+Android
+Debug
+ 12-24 19:23:07.466 5501 D/AndroidRuntime: Shutting down VM 
+00:23:23.503
+Android
+Error
+ 12-24 19:23:07.467 5501 E/AndroidRuntime: FATAL EXCEPTION: main
+Process: com.aistudio.realmhunters.vqkxzp, PID: 5501
+java.lang.RuntimeException: Unable to instantiate activity ComponentInfo{com.aistudio.realmhunters.vqkxzp/com.example.MainActivity}: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3954)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+at android.os.Handler.dispatchMessage(Handler.java:107)
+at android.os.Looper.loopOnce(Looper.java:232)
+at android.os.Looper.loop(Looper.java:317)
+at android.app.ActivityThread.main(ActivityThread.java:8705)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+Caused by: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:259)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:637)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:573)
+at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:95)
+at androidx.core.app.CoreComponentFactory.instantiateActivity(CoreComponentFactory.java:44)
+at android.app.Instrumentation.newActivity(Instrumentation.java:1448)
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3941)
+... 13 more 
+00:23:23.503
+Android
+Log
+ 12-24 19:23:07.482 5501 I/Process : Sending signal. PID: 5501 SIG: 9 
+00:23:41.389
+Android
+Log
+ 12-24 19:23:37.677 5705 I/mhunters.vqkxzp: Late-enabling -Xcheck:jni 
+00:23:41.389
+Android
+Log
+ 12-24 19:23:37.738 5705 I/mhunters.vqkxzp: Using CollectorTypeCMC GC. 
+00:23:41.389
+Android
+Debug
+ 12-24 19:23:37.741 5705 D/nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok 
+00:23:41.389
+Android
+Debug
+ 12-24 19:23:37.819 5705 D/ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar 
+00:24:01.599
+Android
+Debug
+ 12-24 19:23:39.396 5705 D/nativeloader: Configuring clns-7 for other apk /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64:/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.aistudio.realmhunters.vqkxzp 
+00:24:01.599
+Android
+Debug
+ 12-24 19:23:39.415 5705 V/GraphicsEnvironment: Currently set values for:
+angle_gl_driver_selection_pkgs=[]
+angle_gl_driver_selection_values=[]
+Global.Settings values are invalid: number of packages: 0, number of values: 0
+Neither updatable production driver nor prerelease driver is supported. 
+00:24:01.599
+Android
+Log
+ 12-24 19:23:39.451 5705 I/FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT] 
+00:24:01.599
+Android
+Log
+ 12-24 19:23:39.459 5705 I/FirebaseInitProvider: FirebaseApp initialization successful 
+00:24:01.599
+Android
+Error
+ 12-24 19:23:39.535 5705 E/TransactionExecutor: Failed to execute the transaction: tId:1652963179 ClientTransaction{
+tId:1652963179   transactionItems=[
+tId:1652963179     LaunchActivityItem{activityToken=android.os.BinderProxy@e32e484,intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.aistudio.realmhunters.vqkxzp/com.example.MainActivity bnds=[824,1873][997,2068] },ident=180895855,info=ActivityInfo{3142a69 com.example.MainActivity},curConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.206 fontWeightAdjustment=0},overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.5 fontWeightAdjustment=0},deviceId=0,referrer=null,procState=2,state=null,persistentState=null,pendingResults=null,pendingNewIntents=null,sceneTransitionInfo=null,profilerInfo=null,assistToken=android.os.BinderProxy@7bb38a2,shareableActivityToken=android.os.BinderProxy@544a933,activityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 2400, 1080), taskFragmentBounds=Rect(0, 0 - 2400, 1080)}}
+tId:1652963179     ResumeActivityItem{mActivityToken=android.os.BinderProxy@e32e484,procState=-1,updateProcState=false,isForward=true,shouldSendCompatFakeFocus=false}
+tId:1652963179     Target activity: Not found for token: android.os.BinderProxy@e32e484
+tId:1652963179   ]
+tId:1652963179 } 
+00:24:01.599
+Android
+Debug
+ 12-24 19:23:39.535 5705 D/AndroidRuntime: Shutting down VM 
+00:24:01.599
+Android
+Error
+ 12-24 19:23:39.536 5705 E/AndroidRuntime: FATAL EXCEPTION: main
+Process: com.aistudio.realmhunters.vqkxzp, PID: 5705
+java.lang.RuntimeException: Unable to instantiate activity ComponentInfo{com.aistudio.realmhunters.vqkxzp/com.example.MainActivity}: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3954)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+at android.os.Handler.dispatchMessage(Handler.java:107)
+at android.os.Looper.loopOnce(Looper.java:232)
+at android.os.Looper.loop(Looper.java:317)
+at android.app.ActivityThread.main(ActivityThread.java:8705)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+Caused by: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:259)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:637)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:573)
+at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:95)
+at androidx.core.app.CoreComponentFactory.instantiateActivity(CoreComponentFactory.java:44)
+at android.app.Instrumentation.newActivity(Instrumentation.java:1448)
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3941)
+... 13 more 
+00:24:01.599
+Android
+Log
+ 12-24 19:23:45.785 5705 I/Process : Sending signal. PID: 5705 SIG: 9 
+00:24:23.507
+Android
+Log
+ 12-24 19:24:07.897 5847 I/mhunters.vqkxzp: Late-enabling -Xcheck:jni 
+00:24:23.507
+Android
+Log
+ 12-24 19:24:07.936 5847 I/mhunters.vqkxzp: Using CollectorTypeCMC GC. 
+00:24:23.507
+Android
+Debug
+ 12-24 19:24:07.962 5847 D/nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok 
+00:24:23.507
+Android
+Debug
+ 12-24 19:24:08.023 5847 D/ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar 
+00:24:23.507
+Android
+Debug
+ 12-24 19:24:09.697 5847 D/nativeloader: Configuring clns-7 for other apk /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64:/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.aistudio.realmhunters.vqkxzp 
+00:24:23.507
+Android
+Debug
+ 12-24 19:24:09.703 5847 V/GraphicsEnvironment: Currently set values for:
+angle_gl_driver_selection_pkgs=[]
+angle_gl_driver_selection_values=[]
+Global.Settings values are invalid: number of packages: 0, number of values: 0
+Neither updatable production driver nor prerelease driver is supported. 
+00:24:23.507
+Android
+Log
+ 12-24 19:24:09.718 5847 I/FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT] 
+00:24:23.507
+Android
+Log
+ 12-24 19:24:09.721 5847 I/FirebaseInitProvider: FirebaseApp initialization successful 
+00:24:23.508
+Android
+Error
+ 12-24 19:24:09.737 5847 E/TransactionExecutor: Failed to execute the transaction: tId:536588395 ClientTransaction{
+tId:536588395   transactionItems=[
+tId:536588395     LaunchActivityItem{activityToken=android.os.BinderProxy@e32e484,intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.aistudio.realmhunters.vqkxzp/com.example.MainActivity bnds=[824,1873][997,2068] },ident=76991727,info=ActivityInfo{3142a69 com.example.MainActivity},curConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.312 fontWeightAdjustment=0},overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long land night finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90} as.2 s.5 fontWeightAdjustment=0},deviceId=0,referrer=null,procState=2,state=null,persistentState=null,pendingResults=null,pendingNewIntents=null,sceneTransitionInfo=null,profilerInfo=null,assistToken=android.os.BinderProxy@7bb38a2,shareableActivityToken=android.os.BinderProxy@544a933,activityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 2400, 1080), taskFragmentBounds=Rect(0, 0 - 2400, 1080)}}
+tId:536588395     ResumeActivityItem{mActivityToken=android.os.BinderProxy@e32e484,procState=-1,updateProcState=false,isForward=true,shouldSendCompatFakeFocus=false}
+tId:536588395     Target activity: Not found for token: android.os.BinderProxy@e32e484
+tId:536588395   ]
+tId:536588395 } 
+00:24:23.508
+Android
+Debug
+ 12-24 19:24:09.738 5847 D/AndroidRuntime: Shutting down VM 
+00:24:23.508
+Android
+Error
+ 12-24 19:24:09.739 5847 E/AndroidRuntime: FATAL EXCEPTION: main
+Process: com.aistudio.realmhunters.vqkxzp, PID: 5847
+java.lang.RuntimeException: Unable to instantiate activity ComponentInfo{com.aistudio.realmhunters.vqkxzp/com.example.MainActivity}: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3954)
+at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+at android.os.Handler.dispatchMessage(Handler.java:107)
+at android.os.Looper.loopOnce(Looper.java:232)
+at android.os.Looper.loop(Looper.java:317)
+at android.app.ActivityThread.main(ActivityThread.java:8705)
+at java.lang.reflect.Method.invoke(Native Method)
+at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+Caused by: java.lang.ClassNotFoundException: Didn't find class "com.example.MainActivity" on path: DexPathList[[zip file "/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk"],nativeLibraryDirectories=[/data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/lib/arm64, /data/app/~~fvJ8coXUsR_3MdI4Ks5fuQ==/com.aistudio.realmhunters.vqkxzp-HEFh4UwQzi13D4HIpt4WPA==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+at dalvik.system.BaseDexClassLoader.findClass(BaseDexClassLoader.java:259)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:637)
+at java.lang.ClassLoader.loadClass(ClassLoader.java:573)
+at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:95)
+at androidx.core.app.CoreComponentFactory.instantiateActivity(CoreComponentFactory.java:44)
+at android.app.Instrumentation.newActivity(Instrumentation.java:1448)
+at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3941)
+... 13 more 
+00:24:23.508
+Android
+Log
+ 12-24 19:24:09.758 5847 I/Process : Sending signal. PID: 5847 SIG: 9 

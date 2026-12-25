@@ -1,0 +1,6 @@
+{
+  "name": "Realm Hunters",
+  "description": "Landscape 3D multiplayer hide and seek game with colorful characters, clever hiding locations, real-time rooms, and voice chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

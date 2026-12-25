@@ -1,0 +1,130 @@
+{
+  "entities": {
+    "PlayerProfile": {
+      "title": "Player Profile",
+      "description": "Private player preferences and lifetime stats scoped to authenticated UID",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "description": "Player display name (1..32 chars)" },
+        "colorIndex": { "type": "integer", "description": "Preferred character color index (0..11)" },
+        "wins": { "type": "integer", "description": "Total rounds won" },
+        "catches": { "type": "integer", "description": "Total hiders caught" },
+        "matchesPlayed": { "type": "integer", "description": "Total rounds played" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "displayName", "colorIndex", "wins", "catches", "matchesPlayed", "createdAt", "updatedAt"]
+    },
+    "GameRoom": {
+      "title": "Game Room",
+      "description": "Authoritative multiplayer room state, timers, map selection, and first-caught rule tracking",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string", "description": "Uppercase room ID code (4..12 chars)" },
+        "hostId": { "type": "string", "description": "Current room host UID" },
+        "mapId": { "type": "string", "enum": ["mansion", "hotel", "school", "village", "resort", "fortress"] },
+        "publicRoom": { "type": "boolean", "description": "Whether room appears in Quick Match discovery" },
+        "passwordEnabled": { "type": "boolean", "description": "Whether joining requires matching password hash" },
+        "passwordHash": { "type": "string", "description": "SHA-256 hex digest of room password or empty" },
+        "phase": { "type": "string", "enum": ["LOBBY", "HIDING", "SEEKING", "RESULTS"] },
+        "roundNumber": { "type": "integer", "description": "Current round counter" },
+        "seekerId": { "type": "string", "description": "UID of current round Seeker" },
+        "firstCaughtId": { "type": "string", "description": "UID of first Hider caught this round" },
+        "nextSeekerId": { "type": "string", "description": "UID of Seeker for the next round" },
+        "winnerSide": { "type": "string", "enum": ["NONE", "SEEKER", "HIDERS"] },
+        "phaseEndsAtMs": { "type": "integer", "description": "Server-synced target epoch millis for current phase end" },
+        "roundStartedAtMs": { "type": "integer", "description": "Epoch millis when round entered seeking/hiding" },
+        "maxPlayers": { "type": "integer", "description": "Room player cap (2..12)" },
+        "memberUids": { "type": "array", "description": "Bounded list of active member UIDs (max 12)" },
+        "playerCount": { "type": "integer", "description": "Active player count (0..12)" },
+        "lastEventText": { "type": "string", "description": "Short match event status text" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["roomCode", "hostId", "mapId", "publicRoom", "passwordEnabled", "passwordHash", "phase", "roundNumber", "seekerId", "firstCaughtId", "nextSeekerId", "winnerSide", "phaseEndsAtMs", "roundStartedAtMs", "maxPlayers", "memberUids", "playerCount", "lastEventText", "createdAt", "updatedAt"]
+    },
+    "RoomMember": {
+      "title": "Room Member",
+      "description": "Real-time player transform, animation, role, hiding, and voice indicator state",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "roomId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "colorIndex": { "type": "integer" },
+        "readyState": { "type": "boolean" },
+        "role": { "type": "string", "enum": ["HIDER", "SEEKER", "SPECTATOR"] },
+        "caughtState": { "type": "boolean" },
+        "caughtAtMs": { "type": "integer" },
+        "caughtOrder": { "type": "integer" },
+        "posX": { "type": "number" },
+        "posY": { "type": "number" },
+        "posZ": { "type": "number" },
+        "yaw": { "type": "number" },
+        "animState": { "type": "string", "enum": ["IDLE", "WALK", "RUN", "JUMP", "CROUCH", "HIDE", "CAUGHT", "VICTORY"] },
+        "hidingSpotId": { "type": "string" },
+        "micEnabled": { "type": "boolean" },
+        "speakingState": { "type": "boolean" },
+        "voiceChannel": { "type": "string", "enum": ["LIVE", "SPECTATOR"] },
+        "memberUids": { "type": "array" },
+        "lastSeenMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "roomId", "displayName", "colorIndex", "readyState", "role", "caughtState", "caughtAtMs", "caughtOrder", "posX", "posY", "posZ", "yaw", "animState", "hidingSpotId", "micEnabled", "speakingState", "voiceChannel", "memberUids", "lastSeenMs", "createdAt", "updatedAt"]
+    },
+    "InteractiveProp": {
+      "title": "Interactive Prop",
+      "description": "Synchronized doors, wardrobes, curtains, and secret passages for clever hiding and environmental clues",
+      "type": "object",
+      "properties": {
+        "roomId": { "type": "string" },
+        "propKey": { "type": "string" },
+        "openState": { "type": "boolean" },
+        "rustleSeq": { "type": "integer" },
+        "lastActorId": { "type": "string" },
+        "occupiedHint": { "type": "boolean" },
+        "memberUids": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["roomId", "propKey", "openState", "rustleSeq", "lastActorId", "occupiedHint", "memberUids", "updatedAt"]
+    },
+    "VoiceSignal": {
+      "title": "WebRTC Voice Signal",
+      "description": "Ephemeral WebRTC SDP offer/answer and ICE candidate exchange scoped to sender and recipient",
+      "type": "object",
+      "properties": {
+        "roomId": { "type": "string" },
+        "fromUid": { "type": "string" },
+        "toUid": { "type": "string" },
+        "signalType": { "type": "string", "enum": ["OFFER", "ANSWER", "ICE"] },
+        "payload": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["roomId", "fromUid", "toUid", "signalType", "payload", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/players/{userId}": {
+      "schema": { "$ref": "#/entities/PlayerProfile" },
+      "description": "Owner-only player preferences and stats"
+    },
+    "/rooms/{roomId}": {
+      "schema": { "$ref": "#/entities/GameRoom" },
+      "description": "Multiplayer rooms indexed by 6-char uppercase room code"
+    },
+    "/rooms/{roomId}/members/{memberId}": {
+      "schema": { "$ref": "#/entities/RoomMember" },
+      "description": "Live room members with denormalized memberUids for O(1) list queries"
+    },
+    "/rooms/{roomId}/props/{propId}": {
+      "schema": { "$ref": "#/entities/InteractiveProp" },
+      "description": "Interactive hiding props synchronized across room members"
+    },
+    "/rooms/{roomId}/voiceSignals/{signalId}": {
+      "schema": { "$ref": "#/entities/VoiceSignal" },
+      "description": "WebRTC peer-to-peer signaling messages"
+    }
+  }
+}
