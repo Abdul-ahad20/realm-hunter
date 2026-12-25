@@ -23,6 +23,9 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+          accept-android-sdk-licenses: true
 
       - name: Make Gradle executable
         run: chmod +x ./gradlew
@@ -36,3 +39,6 @@ jobs:
           name: Realm-Hunters-Android-APK
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+
+
