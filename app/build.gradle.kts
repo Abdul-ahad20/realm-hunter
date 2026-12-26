@@ -148,3 +148,67 @@ dependencies {
   // "ksp"(libs.androidx.room.compiler)
   // "ksp"(libs.moshi.kotlin.codegen)
 }
+
+// Configuration-cache-safe build-time validation for release signing secrets.
+// Keeps existing signingConfigs intact and leaves debug builds & google-services
+// processing runnable independently.
+val releaseKeystorePathProvider = providers.environmentVariable("KEYSTORE_PATH")
+  .orElse(layout.projectDirectory.file("../my-upload-key.jks").asFile.absolutePath)
+val releaseStorePasswordProvider = providers.environmentVariable("STORE_PASSWORD")
+val releaseKeyPasswordProvider = providers.environmentVariable("KEY_PASSWORD")
+val googleServicesConfigFile = layout.projectDirectory.file("google-services.json").asFile
+
+val verifyReleaseSigningConfig by tasks.registering {
+  group = "verification"
+  description = "Validates that persistent release signing env vars, keystore file, and google-services.json exist."
+  outputs.upToDateWhen { false }
+
+  val keystorePath = releaseKeystorePathProvider
+  val storePassword = releaseStorePasswordProvider
+  val keyPassword = releaseKeyPasswordProvider
+  val gsFile = googleServicesConfigFile
+
+  doLast {
+    val errors = mutableListOf<String>()
+    val resolvedKeystorePath = keystorePath.get()
+    val keystoreFile = File(resolvedKeystorePath)
+
+    if (!keystoreFile.isFile || !keystoreFile.canRead()) {
+      errors += "- Release keystore not found or unreadable at: $resolvedKeystorePath (set KEYSTORE_PATH env var to your persistent .jks file; do not generate a new keystore per build)."
+    }
+    if (storePassword.orNull.isNullOrBlank()) {
+      errors += "- STORE_PASSWORD environment variable is missing or blank."
+    }
+    if (keyPassword.orNull.isNullOrBlank()) {
+      errors += "- KEY_PASSWORD environment variable is missing or blank."
+    }
+    if (!gsFile.isFile || gsFile.length() == 0L) {
+      errors += "- app/google-services.json is missing or empty. Download the updated file from Firebase Console."
+    }
+
+    if (errors.isNotEmpty()) {
+      throw GradleException(
+        buildString {
+          appendLine("Release signing configuration is incomplete (expected keyAlias = 'upload'):")
+          errors.forEach { appendLine(it) }
+          appendLine("Configure GitHub Actions Secrets or local environment variables before running a release build.")
+        }
+      )
+    }
+  }
+}
+
+val releaseSigningTasks = setOf(
+  "validateSigningRelease",
+  "packageRelease",
+  "packageReleaseBundle",
+  "signReleaseBundle",
+  "assembleRelease",
+  "bundleRelease",
+)
+tasks.configureEach {
+  if (name in releaseSigningTasks) {
+    dependsOn(verifyReleaseSigningConfig)
+  }
+}
+

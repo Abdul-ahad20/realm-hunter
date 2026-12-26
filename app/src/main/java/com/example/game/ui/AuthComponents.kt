@@ -21,7 +21,9 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.Login
 import androidx.compose.material.icons.rounded.VisibilityOff
@@ -57,7 +59,9 @@ import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
+import androidx.credentials.exceptions.GetCredentialException
 import androidx.credentials.exceptions.NoCredentialException
+import com.google.firebase.auth.FirebaseAuthException
 import coil.compose.AsyncImage
 import com.example.R
 import com.example.ui.theme.RealmAmber
@@ -163,8 +167,12 @@ fun onGoogleSignInClicked(
             val cred = credentialManager.getCredential(activity, request).credential
             if (cred is CustomCredential && cred.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
                 val token = GoogleIdTokenCredential.createFrom(cred.data).idToken
-                Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
-                onAuthSuccess()
+                val result = Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
+                if (result.user != null) {
+                    onAuthSuccess()
+                } else {
+                    onAuthError("Sign-in returned an empty account. Please try again.")
+                }
             } else {
                 onAuthError("Unexpected credential type returned.")
             }
@@ -175,9 +183,24 @@ fun onGoogleSignInClicked(
             onAuthCancelled()
         } catch (e: CancellationException) {
             throw e
+        } catch (e: GetCredentialException) {
+            val raw = e.message.orEmpty()
+            Log.e("Auth", "Google Sign-In credential error: ${e.type} - $raw", e)
+            val friendly = when {
+                raw.contains("28444") || raw.contains("Developer error", ignoreCase = true) || raw.contains("10:") ->
+                    "App signing key mismatch (SHA-1 not registered in Firebase). Add this release APK's SHA-1 fingerprint in Firebase Console."
+                raw.contains("network", ignoreCase = true) ->
+                    "Network error during Google Sign-In. Check your internet connection and retry."
+                else -> "Sign-in error (${e.type}): ${raw.ifBlank { "Please try again." }}"
+            }
+            onAuthError(friendly)
+        } catch (e: FirebaseAuthException) {
+            Log.e("Auth", "Firebase Auth error: ${e.errorCode} - ${e.message}", e)
+            onAuthError("Authentication error (${e.errorCode}): ${e.localizedMessage ?: "Please try again."}")
         } catch (e: Exception) {
             Log.e("Auth", "Google Sign-In failed", e)
-            onAuthError(e.localizedMessage ?: "Sign in failed. Please try again.")
+            val msg = e.localizedMessage ?: "Sign in failed. Please try again."
+            onAuthError(msg)
         }
     }
 }
@@ -319,7 +342,9 @@ fun AuthScreen(onAuthSuccess: () -> Unit) {
                     .border(1.dp, RealmSurfaceStroke, RoundedCornerShape(24.dp)),
             ) {
                 Column(
-                    modifier = Modifier.padding(24.dp),
+                    modifier = Modifier
+                        .verticalScroll(rememberScrollState())
+                        .padding(24.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     Text(
