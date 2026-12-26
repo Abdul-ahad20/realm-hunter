@@ -67,16 +67,52 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           KEYSTORE_FILE="$RUNNER_TEMP/release-upload.jks"
-          if ! printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\n\r ' | base64 --decode > "$KEYSTORE_FILE"; then
-            echo "::error::Failed to decode ANDROID_KEYSTORE_BASE64. Re-encode your persistent .jks file without line breaks."
-            exit 1
-          fi
-          chmod 600 "$KEYSTORE_FILE"
+          KEYSTORE_FILE="$KEYSTORE_FILE" python3 - <<'PY'
+          import base64, os, re, sys
 
-          if [ ! -s "$KEYSTORE_FILE" ]; then
-            echo "::error::Decoded release keystore file is empty."
-            exit 1
-          fi
+          raw = os.environ.get("ANDROID_KEYSTORE_BASE64", "")
+          # Strip optional UTF-8 BOM and all ASCII whitespace (spaces, tabs, CR, LF)
+          if raw.startswith("\ufeff"):
+              raw = raw[1:]
+          cleaned = re.sub(r"[\s]+", "", raw)
+
+          if not cleaned:
+              print("::error::ANDROID_KEYSTORE_BASE64 is empty after stripping whitespace.")
+              sys.exit(1)
+
+          if re.search(r"[^A-Za-z0-9+/=]", cleaned):
+              bad_count = len(re.findall(r"[^A-Za-z0-9+/=]", cleaned))
+              print(f"::error::ANDROID_KEYSTORE_BASE64 contains {bad_count} invalid non-Base64 character(s) (e.g., quotes, URL/prefix, or corrupted copy-paste).")
+              print("::error::Re-encode your persistent .jks file directly with: base64 -w 0 <keystore.jks> and update the GitHub secret.")
+              sys.exit(1)
+
+          if len(cleaned) % 4 != 0:
+              print(f"::error::ANDROID_KEYSTORE_BASE64 length ({len(cleaned)}) is not a multiple of 4 (likely truncated or missing trailing '=' padding during copy-paste).")
+              print("::error::Re-encode your persistent .jks file directly with: base64 -w 0 <keystore.jks> and update the GitHub secret.")
+              sys.exit(1)
+
+          if not re.fullmatch(r"[A-Za-z0-9+/]+={0,2}", cleaned):
+              print("::error::ANDROID_KEYSTORE_BASE64 has invalid '=' padding placement.")
+              print("::error::Re-encode your persistent .jks file directly with: base64 -w 0 <keystore.jks> and update the GitHub secret.")
+              sys.exit(1)
+
+          try:
+              decoded = base64.b64decode(cleaned, validate=True)
+          except Exception:
+              print("::error::ANDROID_KEYSTORE_BASE64 failed strict Base64 decoding (corrupted padding or data).")
+              print("::error::Re-encode your persistent .jks file directly with: base64 -w 0 <keystore.jks> and update the GitHub secret.")
+              sys.exit(1)
+
+          if not decoded:
+              print("::error::Decoded release keystore file is empty.")
+              sys.exit(1)
+
+          out_path = os.environ["KEYSTORE_FILE"]
+          with open(out_path, "wb") as f:
+              f.write(decoded)
+          os.chmod(out_path, 0o600)
+          print(f"Decoded persistent keystore ({len(decoded)} bytes); verifying with keytool...")
+          PY
 
           # Verify keystore opens and contains the expected alias ('upload')
           if ! CERT_INFO="$(keytool -J-Duser.language=en -list -v \
